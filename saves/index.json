@@ -1,0 +1,115 @@
+{
+    "version":  1,
+    "saves":  [
+                  {
+                      "file":  "story-20.zip",
+                      "group":  "story",
+                      "name_ar":  "20%",
+                      "name_en":  "20%",
+                      "mission":  "Bye bye Don",
+                      "modded":  false,
+                      "size":  712693,
+                      "sha256":  "4917167c3e1538a605f515597b4e111fa9344d90f16d471c2ebe55e42de41a0a"
+                  },
+                  {
+                      "file":  "story-50.zip",
+                      "group":  "story",
+                      "name_ar":  "50%",
+                      "name_en":  "50%",
+                      "mission":  "Dubious Provenance",
+                      "modded":  false,
+                      "size":  3576639,
+                      "sha256":  "f7817ff7c2dd3b4a28f578fc9b6b47978989388202c4f003208af258430315d8"
+                  },
+                  {
+                      "file":  "story-70.zip",
+                      "group":  "story",
+                      "name_ar":  "70%",
+                      "name_en":  "70%",
+                      "mission":  "Company Cars",
+                      "modded":  false,
+                      "size":  1528138,
+                      "sha256":  "99fac601ab9a3c9beb24e23d5391688f2bd4938e9856b9cb1247464ecc980731"
+                  },
+                  {
+                      "file":  "story-100.zip",
+                      "group":  "story",
+                      "name_ar":  "100%",
+                      "name_en":  "100%",
+                      "mission":  "The End of the Road",
+                      "modded":  false,
+                      "size":  3670082,
+                      "sha256":  "5fa2330dedb66d5d8b688d80cae3367f8ccefce47bc3f048476cde118b4dc842"
+                  },
+                  {
+                      "file":  "chapter-1-jason-house.zip",
+                      "group":  "chapter",
+                      "name_ar":  "الفصل 1، بيت جيسون",
+                      "name_en":  "Chapter 1, Jason House",
+                      "mission":  "Autosave",
+                      "modded":  false,
+                      "size":  283092,
+                      "sha256":  "1b36fc7855f8a4429cc8fbe0da952e5031c3bed8e61a2ad4ad4bfd30aaaf17d7"
+                  },
+                  {
+                      "file":  "chapter-1-missions-1-19.zip",
+                      "group":  "chapter",
+                      "name_ar":  "الفصل 1، المهمات 1 إلى 19",
+                      "name_en":  "Chapter 1, missions 1-19",
+                      "mission":  "Recalibration",
+                      "modded":  false,
+                      "size":  4921755,
+                      "sha256":  "d1d36618773af9e412388ebb05defb5aad838e79dc9eb01fe3eb69d263bbe6d9"
+                  },
+                  {
+                      "file":  "chapter-2-both-characters.zip",
+                      "group":  "chapter",
+                      "name_ar":  "الفصل 2، تتحكم بالشخصيتين",
+                      "name_en":  "Chapter 2, both characters",
+                      "mission":  "Behind on Payments",
+                      "modded":  false,
+                      "size":  2795356,
+                      "sha256":  "ff47a469754a1d21fc4c8a1dc2daef9d466741f38bef5550bb50130d6eb0d99a"
+                  },
+                  {
+                      "file":  "chapter-2-missions-1-10.zip",
+                      "group":  "chapter",
+                      "name_ar":  "الفصل 2، المهمات 1 إلى 10",
+                      "name_en":  "Chapter 2, missions 1-10",
+                      "mission":  "Afternoon Delight",
+                      "modded":  false,
+                      "size":  6310554,
+                      "sha256":  "27d572e5be2c87516644dd6e501ff48fdc3cbfb70fb2a6045ffa68c169f6cf5a"
+                  },
+                  {
+                      "file":  "chapter-3-start.zip",
+                      "group":  "chapter",
+                      "name_ar":  "الفصل 3، البداية",
+                      "name_en":  "Chapter 3, start",
+                      "mission":  "Welcome to Vice City",
+                      "modded":  false,
+                      "size":  2802074,
+                      "sha256":  "b5a0cd6b0b6f1ab7dc5e31284ba4bb10812c3a3fe109d51bd5b005a05f393580"
+                  },
+                  {
+                      "file":  "chapter-3-missions-1-5.zip",
+                      "group":  "chapter",
+                      "name_ar":  "الفصل 3، المهمات 1 إلى 5",
+                      "name_en":  "Chapter 3, missions 1-5",
+                      "mission":  "Mami Knows Best",
+                      "modded":  false,
+                      "size":  7054963,
+                      "sha256":  "4201a38d1e0b2422fd4631a7622750c0f101de3298aef86cd5d410bc987c09ed"
+                  },
+                  {
+                      "file":  "modded-starter-maxed.zip",
+                      "group":  "modded",
+                      "name_ar":  "بداية معدّلة، كل شي فل",
+                      "name_en":  "Modded starter, everything maxed",
+                      "mission":  "Gone Fishing",
+                      "modded":  true,
+                      "size":  570616,
+                      "sha256":  "b923bb4fd02f6858606c6b2ac9c32ce276469045c4627a072c307d3a4cb06692"
+                  }
+              ]
+}
