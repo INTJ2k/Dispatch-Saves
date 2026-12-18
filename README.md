@@ -65,6 +65,8 @@
 
 ## English
 
+![The Saves page in Dispatch Launcher](screen-en.png)
+
 Ready saves for Vodka: by story progress (20%, 50%, 70%, 100%), by chapter, and one modded starter with everything maxed. Install them from the **Saves** button in Dispatch Launcher, which checks each file's SHA-256 and backs up your current save first. Or close the game, back up `%APPDATA%\app.skuza.vodka\data\7952987A\saves`, and put the `saves` folder from the zip in its place.
 
 Save files only: no programs, no personal data. Spoilers: mission names show how far the story is.
